@@ -21,7 +21,7 @@ for a runtime project, but two classes of issue are still in scope.
   <https://www.nvidia.com/en-us/security/>, not here.
 - Bugs in third-party AI agents, IDEs, or runtimes that load this
   bundle. Report those to the agent / IDE vendor.
-- Bugs in NVIDIA's NVCARPS scanning + signing pipeline. Report those
+- Bugs in NVIDIA's skill scanning + signing pipeline. Report those
   through the channel documented at the NVIDIA Skills catalog
   (<https://github.com/NVIDIA/skills>).
 

@@ -2,6 +2,7 @@
 
 **Production-grade agent skill bundle for NVIDIA DOCA — 53 skills covering every public DOCA library, service, and tool.**
 
+[![NVIDIA Verified Plugin](https://img.shields.io/badge/NVIDIA-Verified%20Plugin-76B900?style=flat&logo=nvidia&logoColor=white)](https://github.com/NVIDIA/skills#plugin-catalog)
 [![NVIDIA](https://img.shields.io/badge/NVIDIA-DOCA-76B900?style=flat&logo=nvidia&logoColor=white)](https://docs.nvidia.com/doca/sdk/index.html)
 [![Agent Skills Spec](https://img.shields.io/badge/Agent%20Skills-Specification-blue)](https://agentskills.io/specification)
 [![License](https://img.shields.io/badge/License-NVIDIA%20Software-green.svg)](#license)
@@ -33,6 +34,26 @@ The bundle covers **one skill per library, service and tool of the public DOCA r
 The whole bundle is **vendor-neutral by design**: the directory layout is `skills/<name>/SKILL.md` (the AgentSkills.io standard), not `.claude/skills/` or any other runtime-specific path, so the bundle reads naturally to any agent that follows the open standard.
 
 ---
+
+## Install the NVIDIA Verified Plugin
+
+The `nvidia-doca` plugin packages all 53 skills and is listed in the NVIDIA/skills marketplace for Claude Code, Codex and Cursor.
+
+```bash
+# Claude Code
+/plugin marketplace add NVIDIA/skills
+/plugin install nvidia-doca@nvidia-official
+
+# Codex
+codex plugin marketplace add NVIDIA/skills
+codex plugin add nvidia-doca@nvidia-official
+```
+
+**Cursor:** install from the Cursor Marketplace, or add the NVIDIA/skills marketplace.
+
+Learn more about NVIDIA Verified skills and plugins: [docs.nvidia.com/skills](https://docs.nvidia.com/skills).
+
+To install individual skills instead, use the Quickstart below.
 
 ## Quickstart
 

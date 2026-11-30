@@ -20,7 +20,7 @@ exists so that the reader does not have to leave the repository.
   with the same care you would give a production change.
 - No private commercial information, no embargoed feature names, no
   NVIDIA-internal URLs. Public sources only — enforced by automated checks
-  and by NVCARPS at publication time.
+  and by the NVIDIA skill signing pipeline at publication time.
 - Follow [`CONTRIBUTING.md`](CONTRIBUTING.md) for the rules of engagement.
 
 ## Reporting
