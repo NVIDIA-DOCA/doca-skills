@@ -103,7 +103,7 @@ debug / deployment / programming-guide overlays.
   outside the DOCA SDK and not modelled here (DTS as deployed is covered
   by `doca-dts`).
 - **NVIDIA Network Operator** — has its own AI skills at
-  <https://mellanox.github.io/network-operator-docs/ai-skills.html>;
+  <https://docs.nvidia.com/networking/display/kubernetes2670/ai-skills.html>;
   use those.
 - **BlueField BSP / BFB / RShim / TMFIFO / BMC** lifecycle — out of
   bundle; the agent will route to public BlueField BSP docs.

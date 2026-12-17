@@ -54,7 +54,7 @@ agent should *route, not invent*:
    and similar. Each is owned by a different team with its own docs and
    (in some cases) its own skills bundle — Network Operator skills, for
    example, already live at
-   <https://mellanox.github.io/network-operator-docs/ai-skills.html>.
+   <https://docs.nvidia.com/networking/display/kubernetes2670/ai-skills.html>.
 2. **NVIDIA-internal development workflows** (code review, test
    infrastructure, release process).
 3. **Cross-vendor comparisons and commercial / contractual content** —

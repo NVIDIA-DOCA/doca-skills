@@ -24,7 +24,7 @@ This repository ships **53 portable, [AgentSkills.io](https://agentskills.io/spe
 >
 > - **DOCA Platform Framework (DPF)** — separately-productized, with its own documentation.
 > - **DOCA Microservices** — DOCA HBN Service, DOCA BlueMan Service, DOCA SNAP Services, DOCA Virtio-net Service. These are productized outside the DOCA SDK and are not modelled here. The one exception is the DOCA Telemetry Service as deployed, covered by [`doca-dts`](skills/services/doca-dts/SKILL.md).
-> - **NVIDIA Network Operator** — already has its own AI skills shipped at <https://mellanox.github.io/network-operator-docs/ai-skills.html>; use those for Network Operator questions.
+> - **NVIDIA Network Operator** — already has its own AI skills shipped at <https://docs.nvidia.com/networking/display/kubernetes2670/ai-skills.html>; use those for Network Operator questions.
 > - **BlueField BSP / BFB / `bfb-install` / RShim / TMFIFO / `bf.cfg` / BMC** lifecycle — the agent will recognize the boundary, route to public BlueField BSP docs, and refuse to invent BSP procedure.
 >
 > When the agent receives a question about an out-of-scope product it does **not** synthesize an answer from training knowledge. The required response shape is: (a) name the product as externally-productized and out-of-bundle, (b) name the boundary (the bundle covers the public DOCA SDK), and (c) route the user to the right authoritative `docs.nvidia.com/doca/sdk/` page and the DOCA Developer Forum search hint — via the per-product row in [`doca-public-knowledge-map`](skills/doca-public-knowledge-map/SKILL.md). Full non-goal contract: [`AGENTS.md` § Non-goals item 7](AGENTS.md#non-goals-questions-the-agent-should-recognize-and-refuse-politely).
